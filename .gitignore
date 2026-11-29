@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pnpm-store/
+.env*
+/course_tracker.db
+/course_tracker.db-*
