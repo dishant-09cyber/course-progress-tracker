@@ -2,6 +2,18 @@
 
 A local course delivery tracker for instructors. Use it to review the weekly plan, record completions, reschedule topics, and compare planned coverage with actual progress. The React frontend uses a Python API backed by SQLite.
 
+## Interactive demo
+
+[Open the GitHub Pages demo](https://dishant-09cyber.github.io/course-progress-tracker/). It starts with the bundled syllabus and saves edits separately in each browser. The demo opens at teaching week 4 so visitors can explore overdue topics and reschedule them.
+
+To build the static demo for GitHub Pages, run:
+
+```sh
+pnpm --dir "Course Progress Tracker" build --mode demo --base /course-progress-tracker/
+```
+
+GitHub Pages serves the contents of the resulting `dist` directory from the `gh-pages` branch.
+
 ## Run locally
 
 1. Use Python 3, Node.js 22.12 or later, and pnpm.

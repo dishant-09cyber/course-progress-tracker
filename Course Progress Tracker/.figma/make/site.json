@@ -1,4 +1,5 @@
 {
+  "title": "Course Progress Tracker",
   "description": "Helps university instructors and students compare weekly course plans with actual progress, track overdue and rescheduled topics, and identify where teaching is falling behind.",
   "robots": {
     "index": false
